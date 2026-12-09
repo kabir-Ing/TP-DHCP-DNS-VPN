@@ -34,8 +34,8 @@ Le rapport PDF d’origine est disponible dans [`documentation/rapport-original.
 - Configuration de l’accès distant et du VPN
 - Vérification de services réseau
 
-**Apprendre • Construire • Sécuriser • Progresser**
+**Analyser • Résoudre • Optimiser • Sécuriser**
 
 ---
 
-*Projet pédagogique réalisé dans un environnement de laboratoire.*
+* Configuration réalisé dans un environnement de laboratoire.*
