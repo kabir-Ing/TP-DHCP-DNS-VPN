@@ -1,4 +1,4 @@
-# TP – DHCP, DNS et VPN
+# Configuration – DHCP, DNS et VPN
 
 ## Présentation
 
