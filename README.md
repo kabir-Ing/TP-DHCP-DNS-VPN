@@ -22,7 +22,7 @@ Projet pratique  consacré à l’installation et à la configuration de service
 ## Documentation détaillée
 
 
-Le rapport PDF d’origine est disponible dans [`documentation/rapport-original.pdf`](Rapport_DHCP-DNS-VPN).
+Le rapport PDF d’origine est disponible dans [`documentation/rapport-original.pdf`](Rapport_DHCP-DNS-VPN.pdf).
 
 
 
