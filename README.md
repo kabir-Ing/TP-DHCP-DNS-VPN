@@ -38,4 +38,4 @@ Le rapport PDF d’origine est disponible dans [`documentation/rapport-original.
 
 ---
 
-* Configuration réalisé dans un environnement de laboratoire.*
+*Configuration réalisé dans un environnement de laboratoire.*
